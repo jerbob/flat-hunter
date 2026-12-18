@@ -1,0 +1,665 @@
+{
+ "requests": [
+  {
+   "updateSheetProperties": {
+    "properties": {
+     "sheetId": 0,
+     "title": "Shortlist"
+    },
+    "fields": "title"
+   }
+  },
+  {
+   "addSheet": {
+    "properties": {
+     "sheetId": 1,
+     "title": "Requirements"
+    }
+   }
+  },
+  {
+   "addTable": {
+    "table": {
+     "name": "Shortlist",
+     "range": {
+      "sheetId": 0,
+      "startRowIndex": 0,
+      "endRowIndex": 1,
+      "startColumnIndex": 0,
+      "endColumnIndex": 26
+     },
+     "rowsProperties": {
+      "headerColorStyle": {
+       "rgbColor": {
+        "red": 0.208,
+        "green": 0.408,
+        "blue": 0.329
+       }
+      },
+      "firstBandColorStyle": {
+       "rgbColor": {
+        "red": 1,
+        "green": 1,
+        "blue": 1
+       }
+      },
+      "secondBandColorStyle": {
+       "rgbColor": {
+        "red": 0.965,
+        "green": 0.973,
+        "blue": 0.976
+       }
+      }
+     },
+     "columnProperties": [
+      {
+       "columnIndex": 0,
+       "columnName": "ID"
+      },
+      {
+       "columnIndex": 1,
+       "columnName": "Status",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "New"
+          },
+          {
+           "userEnteredValue": "Interested"
+          },
+          {
+           "userEnteredValue": "To view"
+          },
+          {
+           "userEnteredValue": "Viewing booked"
+          },
+          {
+           "userEnteredValue": "Viewed"
+          },
+          {
+           "userEnteredValue": "Applied"
+          },
+          {
+           "userEnteredValue": "Rejected"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 2,
+       "columnName": "Meets must-haves"
+      },
+      {
+       "columnIndex": 3,
+       "columnName": "Area",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "<AREA 1>"
+          },
+          {
+           "userEnteredValue": "<AREA 2>"
+          },
+          {
+           "userEnteredValue": "..."
+          },
+          {
+           "userEnteredValue": "Other"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 4,
+       "columnName": "Address"
+      },
+      {
+       "columnIndex": 5,
+       "columnName": "Rent",
+       "columnType": "CURRENCY"
+      },
+      {
+       "columnIndex": 6,
+       "columnName": "Bedrooms",
+       "columnType": "DOUBLE"
+      },
+      {
+       "columnIndex": 7,
+       "columnName": "Available from"
+      },
+      {
+       "columnIndex": 8,
+       "columnName": "Link"
+      },
+      {
+       "columnIndex": 9,
+       "columnName": "<FEATURE 1>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 10,
+       "columnName": "<FEATURE 2>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 11,
+       "columnName": "<FEATURE 3>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 12,
+       "columnName": "<FEATURE 4>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 13,
+       "columnName": "<FEATURE 5>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 14,
+       "columnName": "<FEATURE 6>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 15,
+       "columnName": "<FEATURE 7>",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Yes"
+          },
+          {
+           "userEnteredValue": "No"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 16,
+       "columnName": "Living room faces",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "S"
+          },
+          {
+           "userEnteredValue": "SW"
+          },
+          {
+           "userEnteredValue": "W"
+          },
+          {
+           "userEnteredValue": "SE"
+          },
+          {
+           "userEnteredValue": "E"
+          },
+          {
+           "userEnteredValue": "NW"
+          },
+          {
+           "userEnteredValue": "NE"
+          },
+          {
+           "userEnteredValue": "N"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 17,
+       "columnName": "<PERSON 1> (1–5)",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "1"
+          },
+          {
+           "userEnteredValue": "2"
+          },
+          {
+           "userEnteredValue": "3"
+          },
+          {
+           "userEnteredValue": "4"
+          },
+          {
+           "userEnteredValue": "5"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 18,
+       "columnName": "<PERSON 1>'s notes"
+      },
+      {
+       "columnIndex": 19,
+       "columnName": "<PERSON 2> (1–5)",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "1"
+          },
+          {
+           "userEnteredValue": "2"
+          },
+          {
+           "userEnteredValue": "3"
+          },
+          {
+           "userEnteredValue": "4"
+          },
+          {
+           "userEnteredValue": "5"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "columnIndex": 20,
+       "columnName": "<PERSON 2>'s notes"
+      },
+      {
+       "columnIndex": 21,
+       "columnName": "From the listing"
+      },
+      {
+       "columnIndex": 22,
+       "columnName": "Listing ID"
+      },
+      {
+       "columnIndex": 23,
+       "columnName": "Added on"
+      },
+      {
+       "columnIndex": 24,
+       "columnName": "Score",
+       "columnType": "DOUBLE"
+      },
+      {
+       "columnIndex": 25,
+       "columnName": "Style",
+       "columnType": "DROPDOWN",
+       "dataValidationRule": {
+        "condition": {
+         "type": "ONE_OF_LIST",
+         "values": [
+          {
+           "userEnteredValue": "Loved style"
+          },
+          {
+           "userEnteredValue": "Neutral"
+          },
+          {
+           "userEnteredValue": "Hard no"
+          },
+          {
+           "userEnteredValue": "Unknown"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "addConditionalFormatRule": {
+    "index": 0,
+    "rule": {
+     "ranges": [
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 0,
+       "endColumnIndex": 26
+      }
+     ],
+     "booleanRule": {
+      "condition": {
+       "type": "CUSTOM_FORMULA",
+       "values": [
+        {
+         "userEnteredValue": "=$B2=\"Rejected\""
+        }
+       ]
+      },
+      "format": {
+       "textFormat": {
+        "foregroundColor": {
+         "red": 0.6,
+         "green": 0.6,
+         "blue": 0.6
+        },
+        "strikethrough": true
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "addConditionalFormatRule": {
+    "index": 1,
+    "rule": {
+     "ranges": [
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 2,
+       "endColumnIndex": 3
+      },
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 9,
+       "endColumnIndex": 16
+      }
+     ],
+     "booleanRule": {
+      "condition": {
+       "type": "TEXT_EQ",
+       "values": [
+        {
+         "userEnteredValue": "Yes"
+        }
+       ]
+      },
+      "format": {
+       "backgroundColor": {
+        "red": 0.851,
+        "green": 0.918,
+        "blue": 0.824
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "addConditionalFormatRule": {
+    "index": 2,
+    "rule": {
+     "ranges": [
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 2,
+       "endColumnIndex": 3
+      },
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 9,
+       "endColumnIndex": 16
+      }
+     ],
+     "booleanRule": {
+      "condition": {
+       "type": "TEXT_EQ",
+       "values": [
+        {
+         "userEnteredValue": "No"
+        }
+       ]
+      },
+      "format": {
+       "backgroundColor": {
+        "red": 0.957,
+        "green": 0.8,
+        "blue": 0.8
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "addConditionalFormatRule": {
+    "index": 3,
+    "rule": {
+     "ranges": [
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 2,
+       "endColumnIndex": 3
+      }
+     ],
+     "booleanRule": {
+      "condition": {
+       "type": "TEXT_EQ",
+       "values": [
+        {
+         "userEnteredValue": "Check"
+        }
+       ]
+      },
+      "format": {
+       "backgroundColor": {
+        "red": 1,
+        "green": 0.945,
+        "blue": 0.8
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "addConditionalFormatRule": {
+    "index": 4,
+    "rule": {
+     "ranges": [
+      {
+       "sheetId": 0,
+       "startRowIndex": 1,
+       "endRowIndex": 1000,
+       "startColumnIndex": 16,
+       "endColumnIndex": 17
+      }
+     ],
+     "booleanRule": {
+      "condition": {
+       "type": "CUSTOM_FORMULA",
+       "values": [
+        {
+         "userEnteredValue": "=AND($Q2<>\"\",ISNUMBER(SEARCH(\",\"&$Q2&\",\",\",\"&SUBSTITUTE(Requirements!$B$9,\" \",\"\")&\",\")))"
+        }
+       ]
+      },
+      "format": {
+       "backgroundColor": {
+        "red": 0.851,
+        "green": 0.918,
+        "blue": 0.824
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "repeatCell": {
+    "range": {
+     "sheetId": 1,
+     "startRowIndex": 0,
+     "endRowIndex": 1,
+     "startColumnIndex": 0,
+     "endColumnIndex": 8
+    },
+    "cell": {
+     "userEnteredFormat": {
+      "textFormat": {
+       "bold": true
+      }
+     }
+    },
+    "fields": "userEnteredFormat.textFormat.bold"
+   }
+  },
+  {
+   "updateDimensionProperties": {
+    "range": {
+     "sheetId": 1,
+     "dimension": "COLUMNS",
+     "startIndex": 0,
+     "endIndex": 1
+    },
+    "properties": {
+     "pixelSize": 320
+    },
+    "fields": "pixelSize"
+   }
+  },
+  {
+   "updateDimensionProperties": {
+    "range": {
+     "sheetId": 1,
+     "dimension": "COLUMNS",
+     "startIndex": 1,
+     "endIndex": 8
+    },
+    "properties": {
+     "pixelSize": 170
+    },
+    "fields": "pixelSize"
+   }
+  }
+ ]
+}

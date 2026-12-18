@@ -1,0 +1,10 @@
+{
+  "name": "flat-hunter",
+  "version": "0.1.0",
+  "description": "Run a rental home search from your inbox: a scored Google Sheets shortlist built from property alert emails, viewing emails filed and archived, agent actions summarised, enquiry forms filled in, and a daily scheduled update.",
+  "author": {
+    "name": "jerbob"
+  },
+  "license": "MIT",
+  "keywords": ["rental", "renting", "flat search", "house hunting", "rightmove", "zoopla", "shortlist", "gmail", "google sheets"]
+}

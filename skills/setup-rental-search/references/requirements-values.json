@@ -1,0 +1,174 @@
+{
+ "range": "Requirements!A1:H36",
+ "values": [
+  [
+   "Setting",
+   "Value"
+  ],
+  [
+   "Max rent per month",
+   "<number>"
+  ],
+  [
+   "Min bedrooms",
+   "<number>"
+  ],
+  [
+   "Ideal bedrooms",
+   "<number>"
+  ],
+  [
+   "Move-in date",
+   "<text>"
+  ],
+  [
+   "Areas and ID codes",
+   "<Name=CODE; Name=CODE>"
+  ],
+  [
+   "Areas ruled out",
+   "<text>"
+  ],
+  [
+   "Currency",
+   "<symbol>"
+  ],
+  [
+   "Preferred living-room aspects",
+   "<e.g. S,SW or blank>"
+  ],
+  [
+   "Property portals",
+   "<e.g. Rightmove, Zoopla, OnTheMarket, OpenRent>"
+  ],
+  [
+   "Gmail label for alerts",
+   "Property alerts"
+  ],
+  [
+   "Gmail label for viewing emails",
+   "Property viewings"
+  ],
+  [
+   "Current home (never file emails about it)",
+   "<address; current agent>"
+  ],
+  [],
+  [
+   "Feature columns",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P"
+  ],
+  [
+   "Feature",
+   "<f1>",
+   "<f2>",
+   "<f3>",
+   "<f4>",
+   "<f5>",
+   "<f6>",
+   "<f7>"
+  ],
+  [
+   "Type",
+   "<Must have|Nice to have|Unused>",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Must be confirmed before adding",
+   "<Yes|No>",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Points if Yes",
+   "<10|4–6|0>",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Points if No",
+   "<-30|-3|0>",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [],
+  [
+   "Ranking weights (Score column)"
+  ],
+  [
+   "Rent over max or too few bedrooms (each)",
+   -30
+  ],
+  [
+   "Exactly the ideal number of bedrooms",
+   8
+  ],
+  [
+   "More bedrooms than ideal",
+   -5
+  ],
+  [
+   "Living room faces a preferred aspect",
+   3
+  ],
+  [
+   "Per 1,000 of rent",
+   -1
+  ],
+  [
+   "Loved style",
+   8
+  ],
+  [
+   "Hard no style",
+   -500
+  ],
+  [
+   "Rejected",
+   -1000
+  ],
+  [],
+  [
+   "Loved style",
+   "<description>"
+  ],
+  [
+   "Hard no",
+   "<description>"
+  ],
+  [],
+  [
+   "Dislikes and lessons",
+   "Detail and examples",
+   "Strength"
+  ],
+  [
+   "<dislike>",
+   "<detail>",
+   "<Hard no|Avoid>"
+  ]
+ ]
+}
